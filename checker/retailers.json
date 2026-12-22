@@ -1,0 +1,37 @@
+[
+  {
+    "id": "the_warehouse",
+    "name": "The Warehouse",
+    "url": "https://www.thewarehouse.co.nz/p/ps5-pro-console/R2956306.html"
+  },
+  {
+    "id": "noel_leeming",
+    "name": "Noel Leeming",
+    "url": "https://www.noelleeming.co.nz/c/gaming/playstation-5/ps5-consoles"
+  },
+  {
+    "id": "harvey_norman",
+    "name": "Harvey Norman",
+    "url": "https://www.harveynorman.co.nz/gaming/consoles/c-playstation/"
+  },
+  {
+    "id": "jb_hifi",
+    "name": "JB Hi-Fi",
+    "url": "https://www.jbhifi.co.nz/collections/games-consoles/ps5-consoles"
+  },
+  {
+    "id": "mighty_ape",
+    "name": "Mighty Ape",
+    "url": "https://www.mightyape.co.nz/mn/buy/mighty-ape-ps5-pro-console-39152958-bndl-c/"
+  },
+  {
+    "id": "pb_tech",
+    "name": "PB Tech",
+    "url": "https://www.pbtech.co.nz/category/gaming/playstation/consoles"
+  },
+  {
+    "id": "sony_store",
+    "name": "Sony Store NZ",
+    "url": "https://direct.playstation.com/en-nz/"
+  }
+]
